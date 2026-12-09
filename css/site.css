@@ -143,7 +143,9 @@ p { margin: 0 0 1em; }
 .person .role { font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--accent-2); }
 .person h3 { font-size: 26px; margin: 14px 0 14px; line-height: 1.15; letter-spacing: -0.025em; }
 .person p { color: var(--dim); font-size: 15.5px; margin-bottom: 18px; }
-.person ul { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+.person { display: flex; flex-direction: column; }
+.person p { margin-bottom: 28px; }
+.person ul { list-style: none; padding: 0; margin: auto 0 0; border-top: 1px solid var(--line); }
 .person li { font-size: 14px; color: var(--text); padding: 11px 0; border-bottom: 1px solid var(--line); }
 .person li:last-child { border-bottom: 0; padding-bottom: 0; }
 
