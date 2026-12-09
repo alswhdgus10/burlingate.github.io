@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact — Burlingate</title>
-  <meta name="description" content="Get in touch with Burlingate, a Silicon Valley AI consulting, education and early-stage investment firm in Santa Clara, California.">
+  <meta name="description" content="Get in touch with Burlingate, a Silicon Valley AI consulting, education and early-stage investment firm.">
   <meta name="theme-color" content="#050608">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/site.css?v=4">
+  <link rel="stylesheet" href="css/site.css?v=5">
 </head>
 <body>
 
@@ -37,70 +37,39 @@
   </section>
 
   <section class="container contact-grid">
+    <div class="contact-email">
+      <div class="label"><span class="dot"></span>Email</div>
+      <a class="mail" href="mailto:burlingate1@gmail.com">burlingate1@gmail.com</a>
+      <a class="btn btn-light" href="mailto:burlingate1@gmail.com">Email us <span class="arr">→</span></a>
+    </div>
     <div class="contact-info">
       <dl>
-        <dt>Email</dt>
-        <dd><a href="mailto:burlingate1@gmail.com">burlingate1@gmail.com</a></dd>
         <dt>Office</dt>
-        <dd>Burlingate LLC<br>Santa Clara, California</dd>
+        <dd>Burlingate LLC<br>Silicon Valley, California</dd>
         <dt>Focus</dt>
-        <dd>AI consulting<br>AI education &amp; talent<br>Early-stage AI investment</dd>
+        <dd>
+          <ul class="focus">
+            <li>AI consulting</li>
+            <li>AI education &amp; talent</li>
+            <li>Early-stage AI investment</li>
+            <li>Cross-border GTM (Asia ↔ U.S.)</li>
+            <li>Business development</li>
+            <li>Corporate development</li>
+          </ul>
+        </dd>
       </dl>
     </div>
-
-    <form class="form" id="contact-form">
-      <div class="row2">
-        <div class="field">
-          <label for="name">Name</label>
-          <input id="name" name="name" type="text" required autocomplete="name">
-        </div>
-        <div class="field">
-          <label for="email">Email</label>
-          <input id="email" name="email" type="email" required autocomplete="email">
-        </div>
-      </div>
-      <div class="row2">
-        <div class="field">
-          <label for="company">Company</label>
-          <input id="company" name="company" type="text" autocomplete="organization">
-        </div>
-        <div class="field">
-          <label for="topic">Interested in</label>
-          <select id="topic" name="topic">
-            <option>AI consulting</option>
-            <option>AI education &amp; talent</option>
-            <option>Investment</option>
-            <option>Something else</option>
-          </select>
-        </div>
-      </div>
-      <div class="field">
-        <label for="message">Message</label>
-        <textarea id="message" name="message" required></textarea>
-      </div>
-      <button class="btn btn-light" type="submit">Send message <span class="arr">→</span></button>
-      <p class="note">Submitting opens your email app with the message addressed to burlingate1@gmail.com.</p>
-    </form>
   </section>
 
   <footer class="site-footer">
     <div class="container">
       <div class="foot-bottom">
         <span>© <span class="year">2026</span> Burlingate LLC</span>
-        <span>Santa Clara, California</span>
+        <span>Silicon Valley, California</span>
       </div>
     </div>
   </footer>
 
   <script src="js/site.js?v=3"></script>
-  <script>
-    document.getElementById('contact-form').addEventListener('submit', function (e) {
-      e.preventDefault();
-      var f = e.target;
-      var subject = '[' + f.topic.value + '] ' + (f.company.value || f.name.value);
-      var body = 'Name: ' + f.name.value + '\nEmail: ' + f.email.value + '\nCompany: ' + f.company.value + '\nInterested in: ' + f.topic.value + '\n\n' + f.message.value;
-      window.location.href = 'mailto:burlingate1@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-    });
-  </script>
 </body>
 </html>
