@@ -3,53 +3,53 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contact — Burlingate Partners</title>
-  <meta name="description" content="Get in touch with Burlingate Partners, a Silicon Valley startup accelerator and venture investor for Asian entrepreneurs.">
+  <title>Contact — Burlingate</title>
+  <meta name="description" content="Get in touch with Burlingate, a Silicon Valley AI consulting, education and early-stage investment firm in Santa Clara, California.">
+  <meta name="theme-color" content="#050608">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-  <meta name="theme-color" content="#0B0F1A">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Saira:wdth,wght@100..125,500..800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/site.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css?v=3">
 </head>
 <body>
 
   <header class="site-header">
     <div class="container">
-      <a class="brand" href="index.html"><img src="img/brand/logo.svg" alt="Burlingate Partners" width="204" height="32"></a>
-      <button class="nav-toggle" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">
-        <span></span><span></span><span></span>
-      </button>
+      <a class="brand" href="index.html" aria-label="Burlingate home"><img src="img/brand/logo-white.svg" alt="Burlingate" width="153" height="24"></a>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
       <nav class="nav" id="nav">
-        <a href="index.html#about">About</a>
-        <a href="index.html#services">Services</a>
+        <a href="index.html#what">What we do</a>
+        <a href="index.html#who">Who we work with</a>
         <a href="index.html#why">Why Burlingate</a>
-        <a href="index.html#process">Process</a>
-        <a class="btn btn-primary" href="contact.html">Contact us</a>
+        <a href="index.html#team">Team</a>
+        <a class="btn btn-light btn-sm" href="contact.html">Contact <span class="arr">→</span></a>
       </nav>
     </div>
   </header>
 
   <section class="page-head">
     <div class="container">
-      <span class="eyebrow">Contact</span>
+      <div class="label"><span class="dot"></span>Contact</div>
       <h1>Let's talk.</h1>
-      <p class="lead">Whether you are a founder preparing for the U.S. market or an investor looking at Asia, we would like to hear from you.</p>
+      <p>Whether you are bringing your company to the U.S., putting AI to work in your business, or building an AI deep-tech startup, we would like to hear from you.</p>
     </div>
   </section>
 
   <section class="container contact-grid">
     <div class="contact-info">
       <dl>
-        <dt>Office</dt>
-        <dd>Burlingate Partners<br>Silicon Valley, CA, United States</dd>
         <dt>Email</dt>
         <dd><a href="mailto:burlingate1@gmail.com">burlingate1@gmail.com</a></dd>
+        <dt>Office</dt>
+        <dd>Burlingate LLC<br>Santa Clara, California</dd>
+        <dt>Focus</dt>
+        <dd>AI consulting<br>AI education &amp; talent<br>Early-stage AI investment</dd>
       </dl>
     </div>
 
     <form class="form" id="contact-form">
-      <div class="row">
+      <div class="row2">
         <div class="field">
           <label for="name">Name</label>
           <input id="name" name="name" type="text" required autocomplete="name">
@@ -59,37 +59,47 @@
           <input id="email" name="email" type="email" required autocomplete="email">
         </div>
       </div>
-      <div class="field">
-        <label for="subject">Subject</label>
-        <input id="subject" name="subject" type="text" required>
+      <div class="row2">
+        <div class="field">
+          <label for="company">Company</label>
+          <input id="company" name="company" type="text" autocomplete="organization">
+        </div>
+        <div class="field">
+          <label for="topic">Interested in</label>
+          <select id="topic" name="topic">
+            <option>AI consulting</option>
+            <option>AI education &amp; talent</option>
+            <option>Investment</option>
+            <option>Something else</option>
+          </select>
+        </div>
       </div>
       <div class="field">
         <label for="message">Message</label>
         <textarea id="message" name="message" required></textarea>
       </div>
-      <button class="btn btn-primary" type="submit">Send message</button>
+      <button class="btn btn-light" type="submit">Send message <span class="arr">→</span></button>
       <p class="note">Submitting opens your email app with the message addressed to burlingate1@gmail.com.</p>
     </form>
   </section>
 
   <footer class="site-footer">
     <div class="container">
-      <div class="foot-brand"><img src="img/brand/mark.svg" alt="" width="26" height="24"><span>© <span id="year"></span> Burlingate Partners. Silicon Valley, CA.</span></div>
-      <div class="links">
-        <a href="index.html">Home</a>
-        <a href="contact.html">Contact</a>
-        <a href="mailto:burlingate1@gmail.com">burlingate1@gmail.com</a>
+      <div class="foot-bottom">
+        <span>© <span class="year">2026</span> Burlingate LLC</span>
+        <span>Santa Clara, California</span>
       </div>
     </div>
   </footer>
 
+  <script src="js/site.js?v=3"></script>
   <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
     document.getElementById('contact-form').addEventListener('submit', function (e) {
       e.preventDefault();
       var f = e.target;
-      var body = 'Name: ' + f.name.value + '\nEmail: ' + f.email.value + '\n\n' + f.message.value;
-      window.location.href = 'mailto:burlingate1@gmail.com?subject=' + encodeURIComponent(f.subject.value) + '&body=' + encodeURIComponent(body);
+      var subject = '[' + f.topic.value + '] ' + (f.company.value || f.name.value);
+      var body = 'Name: ' + f.name.value + '\nEmail: ' + f.email.value + '\nCompany: ' + f.company.value + '\nInterested in: ' + f.topic.value + '\n\n' + f.message.value;
+      window.location.href = 'mailto:burlingate1@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
     });
   </script>
 </body>

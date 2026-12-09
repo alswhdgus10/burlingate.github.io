@@ -3,91 +3,109 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Burlingate Partners — Silicon Valley startup accelerator for Asian entrepreneurs</title>
-  <meta name="description" content="Burlingate Partners is a Silicon Valley startup accelerator and venture investor focused on startups founded by Asian entrepreneurs. Incubation, acceleration, investment, and consulting for global expansion.">
+  <title>Burlingate — AI consulting, education and early-stage investment in Silicon Valley</title>
+  <meta name="description" content="Burlingate is a Silicon Valley AI firm in Santa Clara, California. We help companies adopt AI, train the people who apply it, and invest in early-stage AI deep-tech founders.">
+  <meta property="og:title" content="Burlingate — Put AI to work.">
+  <meta property="og:description" content="AI consulting, AI education and early-stage AI investment from Santa Clara, California.">
+  <meta name="theme-color" content="#050608">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-  <meta name="theme-color" content="#0B0F1A">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Saira:wdth,wght@100..125,500..800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/site.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css?v=3">
 </head>
 <body>
 
-  <header class="site-header">
+  <header class="site-header" id="top">
     <div class="container">
-      <a class="brand" href="index.html"><img src="img/brand/logo.svg" alt="Burlingate Partners" width="204" height="32"></a>
-      <button class="nav-toggle" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">
-        <span></span><span></span><span></span>
-      </button>
+      <a class="brand" href="index.html" aria-label="Burlingate home"><img src="img/brand/logo-white.svg" alt="Burlingate" width="153" height="24"></a>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
       <nav class="nav" id="nav">
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
+        <a href="#what">What we do</a>
+        <a href="#who">Who we work with</a>
         <a href="#why">Why Burlingate</a>
-        <a href="#process">Process</a>
-        <a class="btn btn-primary" href="contact.html">Contact us</a>
+        <a href="#team">Team</a>
+        <a class="btn btn-light btn-sm" href="contact.html">Contact <span class="arr">→</span></a>
       </nav>
     </div>
   </header>
 
   <section class="hero">
-    <img class="hero-mark" src="img/brand/mark.svg" alt="" aria-hidden="true">
+    <div class="hero-bg" aria-hidden="true"></div>
     <div class="container">
-      <span class="eyebrow">Silicon Valley · Asia</span>
-      <h1>The Silicon Valley launchpad for <em>Asian founders.</em></h1>
-      <p class="lead">Burlingate Partners is a startup accelerator and venture investor helping companies founded by Asian entrepreneurs scale from their home markets to the world.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="contact.html">Work with us</a>
-        <a class="btn btn-ghost" href="#services">Explore our services</a>
+      <div class="label"><span class="dot"></span>Silicon Valley · Santa Clara, CA</div>
+      <h1>Put AI to work<span class="muted">.</span></h1>
+      <div class="hero-foot">
+        <p>Burlingate is a Silicon Valley AI firm. We help companies adopt AI, train the people who apply it, and back the deep-tech founders building what comes next.</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="contact.html">Start a conversation <span class="arr">→</span></a>
+          <a class="btn btn-line" href="#what">What we do</a>
+        </div>
       </div>
-      <div class="hero-stats">
-        <div><strong>Headquartered in Silicon Valley</strong><span>Local expertise, global reach</span></div>
-        <div><strong>Partners across Asia</strong><span>Deep ties to regional ecosystems</span></div>
-        <div><strong>Incubation to investment</strong><span>Support across the full journey</span></div>
+      <div class="hero-meta">
+        <div>Consulting<strong>AI adoption strategy</strong></div>
+        <div>Education<strong>Talent development</strong></div>
+        <div>Investment<strong>Early-stage AI deep tech</strong></div>
+        <div>Bridge<strong>Korea ↔ United States</strong></div>
       </div>
     </div>
   </section>
 
-  <section class="section" id="about">
-    <div class="container split">
-      <div>
-        <span class="eyebrow">About</span>
-        <h2>A Silicon Valley startup center built by proven operators.</h2>
+  <section class="statement" id="about">
+    <div class="container reveal">
+      <div class="label"><span class="dot"></span>The gap</div>
+      <p>AI is moving faster than companies can find people who know how to apply it. <span>We close that gap with hands-on advisory, training that builds real capability, and early capital for the founders building what comes next.</span></p>
+    </div>
+  </section>
+
+  <section class="section" id="what">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="label"><span class="dot"></span>What we do</div>
+        <h2>Three ways we help AI create real value.</h2>
       </div>
-      <div>
-        <p>Burlingate is a Silicon Valley startup center and venture investor focused on startups founded by Asian entrepreneurs. It is comprised of proven Silicon Valley professionals from various Asian countries.</p>
-        <p>Burlingate provides a wide range of support and investment to startups, helping them scale and succeed. With its headquarters in Silicon Valley, the firm leverages both local and international expertise to foster innovation and growth.</p>
+      <div class="rows">
+        <div class="row reveal">
+          <div><div class="idx">01</div><h3>AI Consulting</h3></div>
+          <div>
+            <p>We advise companies on where and how to use AI, from adoption strategy to putting it into operations and products. For Korean companies, we also support U.S. market entry and introductions to Silicon Valley partners.</p>
+            <ul><li>Adoption strategy</li><li>Operations &amp; product</li><li>U.S. market entry</li><li>Partner introductions</li></ul>
+          </div>
+        </div>
+        <div class="row reveal">
+          <div><div class="idx">02</div><h3>AI Education &amp; Talent</h3></div>
+          <div>
+            <p>AI programs for developers, founders and professionals, built on real Silicon Valley cases so that people can use what they learn right away.</p>
+            <ul><li>Developers</li><li>Founders</li><li>Professionals</li><li>Silicon Valley case studies</li></ul>
+          </div>
+        </div>
+        <div class="row reveal">
+          <div><div class="idx">03</div><h3>Early-Stage Investment</h3></div>
+          <div>
+            <p>We invest in early-stage AI deep-tech companies and support them beyond capital, with U.S. market entry, local networks and product direction.</p>
+            <ul><li>AI deep tech</li><li>Pre-seed &amp; seed</li><li>Go-to-market</li><li>Product direction</li></ul>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="section section-soft" id="services">
+  <section class="section" id="who">
     <div class="container">
-      <div class="section-head">
-        <span class="eyebrow">Services</span>
-        <h2>Everything a founder needs to go global.</h2>
-        <p>From first idea to institutional investment, we work alongside founders at every stage.</p>
+      <div class="section-head reveal">
+        <div class="label"><span class="dot"></span>Who we work with</div>
+        <h2>Built for both sides of the Pacific.</h2>
       </div>
-      <div class="grid grid-4">
-        <div class="card">
-          <div class="num">01</div>
-          <h3>Startup Incubation</h3>
-          <p>Early-stage support to sharpen the idea, validate the market, and build a company that is ready to raise.</p>
+      <div class="duo reveal">
+        <div>
+          <div class="tag">Korea → U.S.</div>
+          <h3>Korean companies entering the U.S.</h3>
+          <p>Strategy, local partners and an AI playbook for companies preparing to launch, sell and hire in the United States.</p>
         </div>
-        <div class="card">
-          <div class="num">02</div>
-          <h3>Startup Acceleration</h3>
-          <p>Structured programs that prepare Asian startups for U.S. market entry, customers, and partnerships.</p>
-        </div>
-        <div class="card">
-          <div class="num">03</div>
-          <h3>Venture Investment</h3>
-          <p>Direct investment and introductions to our network of Silicon Valley investors and industry leaders.</p>
-        </div>
-        <div class="card">
-          <div class="num">04</div>
-          <h3>Startup Consulting</h3>
-          <p>Hands-on guidance on strategy, go-to-market, fundraising, and cross-border operations.</p>
+        <div>
+          <div class="tag">U.S.</div>
+          <h3>U.S. companies adopting AI</h3>
+          <p>Practical guidance on where AI fits in the business, and training that gives teams the skills to run with it.</p>
         </div>
       </div>
     </div>
@@ -95,83 +113,117 @@
 
   <section class="section" id="why">
     <div class="container">
-      <div class="section-head">
-        <span class="eyebrow">Why Burlingate</span>
-        <h2>Two ecosystems, one team.</h2>
-        <p>Burlingate Partners combines expertise from both Silicon Valley and Asian markets to provide startups with tailored guidance for global expansion.</p>
+      <div class="section-head reveal">
+        <div class="label"><span class="dot"></span>Why Burlingate</div>
+        <h2>Engineers, investors and operators in one team.</h2>
       </div>
-      <div class="grid grid-3">
-        <div class="card pillar">
-          <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
-          <h3>Cross-border expertise</h3>
-          <p>Our partners from across Asia are closely connected with the local communities in their regions, and we bring that network together with Silicon Valley know-how.</p>
+      <div class="grid reveal">
+        <div>
+          <div class="k">01</div>
+          <h3>Technical and investment depth</h3>
+          <p>Deep learning research and financial engineering backgrounds, with quantitative research and portfolio management experience at a global quant hedge fund and major Korean financial institutions.</p>
         </div>
-        <div class="card pillar">
-          <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 15l4-5 3 3 5-6"/></svg></div>
-          <h3>End-to-end support</h3>
-          <p>As an accelerator focused on Asian entrepreneurs, we offer a comprehensive support system, from incubation to investor connections, designed for long-term success.</p>
+        <div>
+          <div class="k">02</div>
+          <div class="big">60+</div>
+          <h3>U.S. universities in our network</h3>
+          <p>An AI and startup community built across U.S. campuses since 2021, alongside roles at an early-stage accelerator and VC.</p>
         </div>
-        <div class="card pillar">
-          <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3l7 4v5c0 4.5-3 8-7 9-4-1-7-4.5-7-9V7l7-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
-          <h3>Trust and transparency</h3>
-          <p>With a foundation built on trust, transparency, and ethical practices, we are committed to creating lasting value for both startups and investors.</p>
+        <div>
+          <div class="k">03</div>
+          <h3>Product and design</h3>
+          <p>A design partner from big tech turns our consulting and education into products and experiences people actually use.</p>
+        </div>
+        <div>
+          <div class="k">04</div>
+          <h3>Government program experience</h3>
+          <p>North America lead for a Korean government global talent program, mentor and expert committee member, and startup program evaluator.</p>
+        </div>
+        <div>
+          <div class="k">05</div>
+          <h3>A bridge between Korea and the U.S.</h3>
+          <p>Having worked on both sides, we understand Korean companies moving into the U.S. and U.S. companies adopting AI, in their own terms.</p>
+        </div>
+        <div>
+          <div class="k">06</div>
+          <h3>Hands-on, not hands-off</h3>
+          <p>We work inside the problem with you, from the first strategy session to the people and products that carry it forward.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section section-soft" id="process">
+  <section class="section" id="team">
     <div class="container">
-      <div class="section-head">
-        <span class="eyebrow">Process</span>
-        <h2>How we work with founders.</h2>
+      <div class="section-head reveal">
+        <div class="label"><span class="dot"></span>Team</div>
+        <h2>Small team. Deep experience.</h2>
       </div>
-      <div class="steps">
-        <div class="step">
-          <div class="k">Step 1</div>
-          <h3>Discovery</h3>
-          <p>We get to know the team, product, and ambitions, and assess fit for the U.S. market.</p>
+      <div class="team reveal">
+        <div class="person">
+          <div class="role">Managing Partner · Founder</div>
+          <h3>Software engineer, quant investor, startup operator.</h3>
+          <p>Bridging Korea and Silicon Valley across engineering, investing and building companies.</p>
+          <ul>
+            <li>M.S. Computer Science (deep learning) · Korea University</li>
+            <li>Master of Financial Engineering · KAIST</li>
+            <li>Head of US at an AI edtech startup since 2021</li>
+            <li>Founder of a U.S. 501(c)(3) foundation</li>
+          </ul>
         </div>
-        <div class="step">
-          <div class="k">Step 2</div>
-          <h3>Strategy</h3>
-          <p>Together we define the go-to-market plan, milestones, and fundraising roadmap.</p>
-        </div>
-        <div class="step">
-          <div class="k">Step 3</div>
-          <h3>Acceleration</h3>
-          <p>Hands-on execution support, introductions, and preparation for investor conversations.</p>
-        </div>
-        <div class="step">
-          <div class="k">Step 4</div>
-          <h3>Investment & growth</h3>
-          <p>Capital, network access, and ongoing guidance as the company scales globally.</p>
+        <div class="person">
+          <div class="role">Partner · Design &amp; UX</div>
+          <h3>Product and experience design from big tech.</h3>
+          <p>Leads product and UX design for our client work and education programs.</p>
+          <ul>
+            <li>UX designer at a big tech company</li>
+            <li>Harvard graduate</li>
+          </ul>
         </div>
       </div>
     </div>
   </section>
 
   <section class="cta">
-    <div class="container">
-      <div>
-        <h2>Building from Asia for the world?</h2>
-        <p>Tell us about your company. We would love to hear from you.</p>
+    <div class="container reveal">
+      <div class="label"><span class="dot"></span>Get in touch</div>
+      <h2>Let's put AI to work.</h2>
+      <div class="hero-actions">
+        <a class="btn btn-light" href="contact.html">Contact us <span class="arr">→</span></a>
+        <a class="btn btn-line" href="mailto:burlingate1@gmail.com">burlingate1@gmail.com</a>
       </div>
-      <a class="btn btn-primary" href="contact.html">Get in touch</a>
     </div>
   </section>
 
   <footer class="site-footer">
     <div class="container">
-      <div class="foot-brand"><img src="img/brand/mark.svg" alt="" width="26" height="24"><span>© <span id="year"></span> Burlingate Partners. Silicon Valley, CA.</span></div>
-      <div class="links">
-        <a href="index.html">Home</a>
-        <a href="contact.html">Contact</a>
-        <a href="mailto:burlingate1@gmail.com">burlingate1@gmail.com</a>
+      <div class="foot-top">
+        <div>
+          <img src="img/brand/logo-white.svg" alt="Burlingate" width="140" height="22">
+          <p>AI consulting, AI education and early-stage AI investment from Silicon Valley.</p>
+        </div>
+        <div class="foot-cols">
+          <div>
+            <span class="label">Company</span>
+            <a href="#what">What we do</a>
+            <a href="#why">Why Burlingate</a>
+            <a href="#team">Team</a>
+          </div>
+          <div>
+            <span class="label">Contact</span>
+            <a href="contact.html">Contact form</a>
+            <a href="mailto:burlingate1@gmail.com">burlingate1@gmail.com</a>
+            <span>Santa Clara, CA</span>
+          </div>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span class="year">2026</span> Burlingate LLC</span>
+        <span>Santa Clara, California</span>
       </div>
     </div>
   </footer>
 
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="js/site.js?v=3"></script>
 </body>
 </html>
